@@ -1,0 +1,88 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+.mcp.json
+.claude
+CLAUDE.md
+README.md
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code related
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# iOS related
+/ios/.symlinks/
+/ios/Pods/
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/ios/.generated/
+/ios/Flutter/App.framework
+/ios/Flutter/engine/
+
+# Generated files
+*.g.dart
+*.freezed.dart
+*.gr.dart
+
+# Local configuration
+.env
+.env.*
+*.local
+
+# Coverage
+coverage/
+
+# Test related
+.test_coverage.dart
+
+# Build artifacts
+*.apk
+*.aab
+*.ipa
+
+# Keystore files
+*.jks
+*.keystore
+
+# Secure storage test files
+test_driver/secrets/
+
+# Generated plugin registrant
+lib/generated_plugin_registrant.dart
+
+# Temporary files
+*.tmp
+*.temp
